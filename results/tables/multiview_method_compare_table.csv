@@ -1,0 +1,21 @@
+method,sample_id,ari_refined_mean,ari_refined_std,report_type
+STAGATE,151507,0.465086,0.101627,mean+-std
+STAGATE-PostSmooth,151507,0.501812,0.079297,mean+-std
+MV-Fused+Smooth,151507,0.538934,0.021879,mean+-std
+GraphST,151507,0.47826351682435964,,single run
+spCLUE,151507,0.5257215138352396,,single run
+STAGATE,151508,0.456145,0.129105,mean+-std
+STAGATE-PostSmooth,151508,0.476401,0.154703,mean+-std
+MV-Fused+Smooth,151508,0.389103,0.027352,mean+-std
+GraphST,151508,0.38152687467514773,,single run
+spCLUE,151508,0.4840603868277144,,single run
+STAGATE,151509,0.564322,0.043692,mean+-std
+STAGATE-PostSmooth,151509,0.568020,0.050881,mean+-std
+MV-Fused+Smooth,151509,0.441323,0.027977,mean+-std
+GraphST,151509,0.5186024884981895,,single run
+spCLUE,151509,0.3994348895735431,,single run
+STAGATE,mean,0.495184,0.099649,mean+-std
+STAGATE-PostSmooth,mean,0.515411,0.099400,mean+-std
+MV-Fused+Smooth,mean,0.456453,0.069573,mean+-std
+GraphST,mean,0.4594642933325656,,single run
+spCLUE,mean,0.4697389300788324,,single run
