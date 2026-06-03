@@ -1,6 +1,6 @@
 # 运行说明
 
-本仓库主要用于整理和展示论文实验。由于原始空间转录组数据、STAGATE 缓存嵌入和第三方方法代码体积较大，仓库中没有直接包含这些大文件。
+本仓库主要用于整理和展示论文实验。由于原始空间转录组数据、缓存嵌入和第三方方法代码体积较大，仓库中没有直接包含这些大文件。
 
 ## 环境依赖
 
@@ -44,19 +44,19 @@ python scripts/core/run_stagate_postproc_adaptive_smooth_fair_dlpfc.py `
 
 ## 主实验脚本
 
-Adaptive PostSmooth 主实验入口：
+STMG 自适应后平滑主实验入口：
 
 ```powershell
 python scripts/core/run_stagate_postproc_adaptive_smooth_fair_dlpfc.py
 ```
 
-常规 STAGATE-PostSmooth 基线：
+基线后平滑方法：
 
 ```powershell
 python scripts/core/run_stagate_postproc_smooth_fair_dlpfc.py
 ```
 
-STAGATE 主干嵌入生成：
+图表示学习嵌入生成：
 
 ```powershell
 python scripts/core/run_stagate_fair_dlpfc.py
@@ -83,8 +83,6 @@ python scripts/plotting/plot_breast_cancer_supplement_figures.py
 ```text
 results/tables/
 figures/
-website/
 ```
 
-这些文件已经足够说明论文中的主要定量结果、案例图和可视化展示功能。
-
+这些文件已经足够说明论文中的主要定量结果和案例图。

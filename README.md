@@ -1,6 +1,6 @@
 # STMG Confidence-Adaptive Smoothing Toolkit
 
-本仓库整理了本科毕业论文《基于多视图图卷积网络的 ST 数据模型及分析》相关的主要代码、实验结果、论文图和可视化网站源码。
+本仓库整理了本科毕业论文《基于多视图图卷积网络的 ST 数据模型及分析》相关的主要实验代码、结果表和论文图。
 
 项目核心目标是：在已有图表示学习结果基础上，引入共识聚类、聚类置信度和自适应后平滑机制，使空间域识别从“全图统一平滑”转向“低置信度区域局部修正”。
 
@@ -17,8 +17,6 @@ ST-Adaptive-PostSmooth-Toolkit/
 ├── scripts/            # 实验代码
 ├── results/            # 已整理的实验结果表
 ├── figures/            # 论文中使用的主要图片
-├── website/            # 可视化网站前端和后端源码
-├── upload_examples/    # 网站上传演示文件
 └── docs/               # 文件说明、运行说明和 Git 上传说明
 ```
 
@@ -29,7 +27,6 @@ ST-Adaptive-PostSmooth-Toolkit/
 - 用聚类边际置信度估计节点级不确定性。
 - 对低置信度节点执行选择性自适应后平滑。
 - 补充样本级触发修正机制，用于缓解 151671 这类基线结果已较清晰样本上的过平滑问题。
-- 提供 React + Vite + ECharts 可视化网站，用于展示结果、上传 CSV / JSON、保存和读取实验数据。
 
 ## 关键结果
 
@@ -53,11 +50,10 @@ Human Breast Cancer 补充实验表明，在非层状、高异质组织中，STM
 
 若需要复现实验，需要将原始数据放到脚本默认的数据目录中，或在运行命令中通过参数指定路径。
 
-部分脚本文件名和历史结果文件中仍保留旧方法名，这是为了兼容原始实验代码和历史记录；论文展示和网站展示统一使用本文最新版命名。
+部分脚本文件名和历史结果文件中仍保留旧方法名，这是为了兼容原始实验代码和历史记录；论文展示统一使用本文最新版命名。
 
 ## 快速查看
 
 - 文件作用说明：见 [docs/FILE_GUIDE.md](docs/FILE_GUIDE.md)
 - 实验运行说明：见 [docs/RUN_GUIDE.md](docs/RUN_GUIDE.md)
-- 网站部署说明：见 [docs/WEBSITE_GUIDE.md](docs/WEBSITE_GUIDE.md)
 - Git 上传说明：见 [docs/GIT_UPLOAD_GUIDE.md](docs/GIT_UPLOAD_GUIDE.md)

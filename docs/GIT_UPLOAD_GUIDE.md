@@ -33,9 +33,8 @@ git push -u origin main
 - 原始空间转录组数据，例如 `.h5ad`。
 - 大型模型权重，例如 `.pt`、`.pth`。
 - 缓存 embedding，例如 `.npy`、`.npz`。
-- 网站运行后生成的 SQLite 数据库，例如 `.sqlite3`。
-- `node_modules` 和 `dist`。
+- 本地运行生成的 SQLite 数据库，例如 `.sqlite3`。
+- `node_modules`、`dist` 以及本地网页工程目录。
 - 包含密码、服务器地址、密钥的 `.env` 文件。
 
 这些内容已经在 `.gitignore` 中排除。
-

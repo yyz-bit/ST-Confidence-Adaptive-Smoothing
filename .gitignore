@@ -25,9 +25,12 @@ figures_*/
 temp_*/
 tmp_*/
 
-# Web build artifacts and dependencies
+# Web build artifacts and local website files
 node_modules/
 dist/
+website/
+upload_examples/
+docs/WEBSITE_GUIDE.md
 website/node_modules/
 website/dist/
 
